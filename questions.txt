@@ -1,0 +1,1201 @@
+What is the primary goal of Human-Computer Interaction (HCI)?
+ Improve computer hardware
+ Make interaction effective, efficient, and satisfying
+ Reduce data usage
+ Teach programming
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Make interaction effective, efficient, and satisfying
+1 point
+Which example represents bad design?
+ A door with a clear push/pull label
+ A TV remote with too many buttons
+ A phone with customizable themes
+ A book with a table of contents
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+A TV remote with too many buttons
+1 point
+Usability mainly describes:
+ App color scheme
+ How easily users achieve their goals
+ Internet speed
+ Type of hardware
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+How easily users achieve their goals
+1 point
+Which of the following is an interactive system?
+ Printed map
+ Digital ATM touch interface
+ Wall poster
+ Paper calendar
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Digital ATM touch interface
+1 point
+Why is understanding user needs important in user-centered design?
+ To reduce app cost
+ To match designs with real user behaviors
+ To create fancy animations
+ To increase marketing budget
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+To match designs with real user behaviors
+1 point
+Why is a door without signifiers (push/pull marks) confusing?
+ It has too much color
+ It uses expensive material
+ Its affordance and signifiers are unclear
+ It is automatic
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Its affordance and signifiers are unclear
+1 point
+What makes a TV remote with many buttons a poor design example?
+ It is heavy
+ Battery drains quickly
+ Cognitive overload and poor usability
+ It is not colorful
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Cognitive overload and poor usability
+1 point
+Which step in user-centered design involves understanding user challenges and context?
+ Advertising
+ Deployment
+ User research
+ Coding
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+User research
+1 point
+Which HCI principle was violated in the Boeing 737 MAX case?
+ Too many UI colors
+ No touchscreen support
+ Lack of visibility and poor feedback for automation
+ Icons were too small
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Lack of visibility and poor feedback for automation
+1 point
+Which concept explains why users make errors when controls do not match their mental model?
+ Animation design
+ Aesthetic layout
+ Mental models and signifiers
+ Download speed
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Mental models and signifiers
+
+According to Henry Dreyfuss’s idea of design, when does a designer succeed?
+ When the product uses the latest technology
+ When users feel comfortable and can use the product without friction
+ When the product is inexpensive
+ When the product looks stylish
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+When users feel comfortable and can use the product without friction
+1 point
+What was a major reason for the commercial failure of Google Glass?
+ No camera support
+ Privacy concerns and awkward design
+ Low screen brightness
+ Lack of wireless connectivity
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Privacy concerns and awkward design
+1 point
+What is the first step in deciding what to design?
+ Finalizing the brand logo
+ Identifying who the users are
+ Choosing color schemes
+ Deciding the marketing plan
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Identifying who the users are
+1 point
+What is the main goal of interaction design according to Sharp, Rogers, and Preece?
+ Supporting communication and interaction in daily life
+ Reducing manufacturing costs
+ Increasing screen brightness
+ Designing for entertainment
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Supporting communication and interaction in daily life
+1 point
+Which of the following best represents User Experience (UX)?
+ How users feel emotionally while using the product
+ The processor speed of a device
+ Only the visual layout
+ The number of features in an app
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+How users feel emotionally while using the product
+1 point
+Why are multidisciplinary teams valuable in interaction design?
+ They reduce the cost of development
+ They make meetings shorter
+ They generate diverse ideas and perspectives
+ They eliminate the need for user testing
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+They generate diverse ideas and perspectives
+1 point
+What is inclusivity in design?
+ Making interfaces look colorful
+ Designing products for diverse user needs and backgrounds
+ Removing advanced features
+ Designing only for expert users
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Designing products for diverse user needs and backgrounds
+1 point
+What is accessibility mainly focused on?
+ Increasing entertainment content
+ Improving device speed
+ Making products usable by people with disabilities
+ Reducing UI animations
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Making products usable by people with disabilities
+1 point
+Which design principle ensures that crucial functions are easy to locate?
+ Memorability
+ Flexibility
+ Aesthetics
+ Visibility
+No, the answer is incorrect.
+Score: 0
+Accepted Answers:
+Visibility
+1 point
+What is affordance in design?
+ The cost of the product
+ Visual cues that indicate how an element should be used
+ The brand reputation
+ The color contrast ratio
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Visual cues that indicate how an element should be used
+
+Which stage of Design Thinking focuses on understanding the user’s needs and behaviors?
+ Prototype
+ Empathize
+ Test
+ Implement
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Empathize
+1 point
+The Double Diamond design process was developed by:
+ Apple
+ Nielsen Norman Group
+ UK Design Council
+ Microsoft Research
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+UK Design Council
+1 point
+Which of the following is not one of the six stages of Design Thinking?
+ Define
+ Ideate
+ Evaluate
+ Empathize
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Evaluate
+1 point
+In the Define stage, the key goal is to:
+ Sketch wireframes
+ Frame the problem clearly
+ Conduct A/B testing
+ Create high-fidelity prototypes
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Frame the problem clearly
+1 point
+Activity-centered design primarily focuses on:
+ User preferences
+ User emotions
+ Tasks and activities users perform
+ Visual layout aesthetics
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Tasks and activities users perform
+1 point
+Which of the following is not a key component of system design?
+ Data Management
+ Interfaces
+ Memory recall
+ Architecture
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Memory recall
+1 point
+The Interaction Design Process emphasizes four basic activities. Which one of these is included?
+ Monetization
+ Discovering requirements
+ Branding
+ Advertising
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Discovering requirements
+1 point
+Genius design relies heavily on:
+ Extensive user testing
+ Designer intuition and expertise
+ Market surveys
+ Accessibility guidelines
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Designer intuition and expertise
+1 point
+Which lifecycle model is based on rapid prototyping and iteration within 5 days?
+ Research in the Wild
+ Waterfall Model
+ Google Design Sprints
+ Spiral Model
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Google Design Sprints
+1 point
+According to Week 3, user involvement is important because:
+ It helps reduce the app size
+ Users can become stakeholders and contribute feedback
+ It speeds up coding
+ It avoids the need for iteration
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Users can become stakeholders and contribute feedback
+
+User perspectives in HCI help designers understand:
+ Only the visual UI layout
+ How users perceive and interact with technology
+ How designers communicate with developers
+ Only system requirements
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+How users perceive and interact with technology
+1 point
+Which of the following is an example of accessibility consideration?
+ Using bright colors only
+ Providing adjustable font sizes and dyslexia-friendly modes
+ Adding decorative animations
+ Increasing advertisements
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Providing adjustable font sizes and dyslexia-friendly modes
+1 point
+Novice users generally prefer:
+ Only voice-based interfaces
+ Highly customizable and complex interfaces
+ Minimal guidance and advanced shortcuts
+ Simple interfaces with clear instructions
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Simple interfaces with clear instructions
+1 point
+A persona is best described as:
+ A real user hired by the company
+ A fictional, data-driven representation of a user
+ A system architecture model
+ A marketing campaign tool
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+A fictional, data-driven representation of a user
+1 point
+Surveys in user research are useful because they:
+ Always provide emotional depth
+ Allow quick collection of large-scale data
+ Guarantee unbiased answers
+ Replace interviews completely
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Allow quick collection of large-scale data
+1 point
+Empathy mapping categorizes insights into:
+ Features, modules, layouts, workflows
+ Says, Thinks, Does, Feels
+ Inputs, outputs, processes, storage
+ Goals, sub-goals, errors, feedback
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Says, Thinks, Does, Feels
+1 point
+A common challenge in user perspectives is:
+ Too many designers
+ Conflicting needs among different user groups
+ Unlimited research time
+ Lack of design tools
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Conflicting needs among different user groups
+1 point
+Affinity mapping is mainly used to:
+ Assign tasks to team members
+ Organize qualitative data into themes
+ Remove unnecessary system features
+ Design UI wireframes
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Organize qualitative data into themes
+1 point
+A POV (Point of View) statement includes:
+ System hardware requirements
+ User, need, and insight
+ UI color preferences
+ Coding-level issues
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+User, need, and insight
+1 point
+Data clustering helps in:
+ Grouping users based on similar behaviors
+ Randomly distributing users
+ Increasing device performance
+ Removing prototypes
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Grouping users based on similar behaviors
+
+Which of the following best describes a conceptual model?
+ A detailed UI layout
+ A mental representation of how a system works
+ A list of system requirements
+ A coding guideline document
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+A mental representation of how a system works
+1 point
+What is an example of an assumption in interface design?
+ Testing a prototype with users
+ Taking something for granted without evidence
+ Mapping user journeys
+ Writing code before wireframes
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Taking something for granted without evidence
+1 point
+Which component is commonly used in online shopping conceptual models?
+ Homepage wallpaper
+ Shopping cart
+ Video playback controls
+ Battery indicator
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Shopping cart
+1 point
+Interface metaphors help users by:
+ Making systems slower
+ Increasing hardware complexity
+ Leveraging familiarity for learning new systems
+ Removing the need for feedback
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Leveraging familiarity for learning new systems
+1 point
+Which cognitive principle states that decision time increases with more choices?
+ Miller’s Law
+ Fitts’s Law
+ Hick’s Law
+ Gestalt Law of Proximity
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Hick’s Law
+1 point
+What is the purpose of a system image?
+ To describe internal code structure
+ To show how the system actually works through the interface
+ To explain marketing strategy
+ To define business revenue
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+To show how the system actually works through the interface
+1 point
+Which of the following is a drawback of interface metaphors?
+ They always reduce cognitive load
+ They break all cultural norms
+ They may limit designers’ creativity
+ They remove the need for conceptual models
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+They may limit designers’ creativity
+1 point
+Cognitive load increases when:
+ Interfaces use familiar patterns
+ Users see excessive irrelevant information
+ Steps are minimized
+ Icons are consistent
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Users see excessive irrelevant information
+1 point
+Which cognitive aspect focuses on how users perceive visual elements?
+ Decision-making
+ Perception
+ Problem-solving
+ Reflective cognition
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Perception
+1 point
+Which emerging trend in interfaces directly uses the human brain for input?
+ AR overlays
+ Voice interaction
+ Brain–Computer Interfaces
+ Card-based UI
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Brain–Computer Interfaces
+
+What is the primary purpose of identifying data requirements in HCI?
+ To create marketing campaigns
+ To determine what information is needed to inform design decisions
+ To reduce memory usage in applications
+ To choose programming languages
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+To determine what information is needed to inform design decisions
+1 point
+Which type of data includes demographics and user preferences?
+ System data
+ User data
+ Context data
+ Task data
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+User data
+1 point
+Which of the following is a qualitative data-gathering technique?
+ Analytics logs
+ Surveys with multiple-choice questions
+ User interviews
+ System performance metrics
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+User interviews
+1 point
+Crowdsourcing in HCI is mainly beneficial because:
+ It reduces the need for user testing
+ It gathers data from diverse and large populations
+ It guarantees unbiased data automatically
+ It eliminates qualitative research
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+It gathers data from diverse and large populations
+1 point
+Fairness in data collection ensures that:
+ All users are treated equitably in data and algorithms
+ The system runs faster
+ Participants cannot withdraw
+ Only expert users are included
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+All users are treated equitably in data and algorithms
+1 point
+Field studies involve:
+ Observing users in controlled lab settings
+ Recording system logs only
+ Observing users in their natural environment
+ Removing outliers from datasets
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Observing users in their natural environment
+1 point
+Which tool is commonly used for real-time data handling?
+ Tableau
+ Firebase
+ NVivo
+ SPSS
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Firebase
+1 point
+Which of the following is a key issue in data ethics?
+ Increasing app performance
+ User interface color selection
+ Transparency in how data is collected and used
+ Adding more user features
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Transparency in how data is collected and used
+1 point
+Inter-Annotator Agreement (IAA) is used to:
+ Visualize data using graphs
+ Measure consistency among multiple annotators
+ Improve system performance
+ Replace manual labeling
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Measure consistency among multiple annotators
+1 point
+Which statistical method is used to find relationships between variables?
+ Affinity mapping
+ Regression analysis
+ Unstructured interviewing
+ Card sorting
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Regression analysis
+
+
+1 point
+What is a prototype in interaction design?
+ A finalized product
+ A manifestation of a design that stakeholders can interact with
+ Only a software demo
+ A marketing document
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+A manifestation of a design that stakeholders can interact with
+1 point
+Which of the following is an example of Lo-Fi prototyping?
+ Pixel-perfect UI
+ Paper sketches
+ Fully interactive app
+ High-resolution mockup
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Paper sketches
+1 point
+Storyboards in prototyping help designers by:
+ Writing code automatically
+ Breaking user tasks into scenes to visualize interaction
+ Generating analytics
+ Creating animations for UI
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Breaking user tasks into scenes to visualize interaction
+1 point
+Which prototyping type provides broad coverage with low detail?
+ Vertical
+ Horizontal
+ Hi-Fi
+ Wizard-of-Oz
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Horizontal
+1 point
+Mid-Fidelity prototypes typically include:
+ Stick figures only
+ Grayscale wireframes with limited interactions
+ Pixel-perfect color UI
+ Final design animations
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Grayscale wireframes with limited interactions
+1 point
+Smart UI refers to interfaces that:
+ Are built only with code
+ Use AI to adapt to user behavior and context
+ Do not require user data
+ Never personalize content
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Use AI to adapt to user behavior and context
+1 point
+Which is an advantage of Smart UI?
+ Random interface behavior
+ Personalized and adaptive user experience
+ Increased manual effort for users
+ No support for accessibility
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Personalized and adaptive user experience
+1 point
+Wizard-of-Oz prototyping involves:
+ A human simulating system responses behind the scenes
+ Full autonomous system
+ Physical hardware testing
+ Running A/B experiments
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+A human simulating system responses behind the scenes
+1 point
+Vertical prototyping focuses on:
+ A wide range of features with little detail
+ A detailed exploration of a single feature
+ Creating only animations
+ Testing final UI only
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+A detailed exploration of a single feature
+1 point
+Which tool is commonly used for mid or high-fidelity UI prototypes?
+ Sticky notes
+ Figma
+ Lego blocks
+ Scenarios only
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Figma
+
+What is the main purpose of evaluation in HCI?
+ To increase hardware performance
+ To assess usability, effectiveness, and user experience
+ To test marketing strategies
+ To reduce development cost
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+To assess usability, effectiveness, and user experience
+1 point
+Which type of evaluation occurs during the design process to refine the product?
+ Summative
+ Diagnostic
+ Formative
+ Longitudinal
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Formative
+1 point
+Usability testing primarily involves:
+ Experts reviewing code
+ Observing real users performing tasks
+ Only collecting analytics
+ Replacing prototypes with final UI
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Observing real users performing tasks
+1 point
+Which evaluation method requires evaluators to simulate user behavior step-by-step?
+ Heuristic Evaluation
+ Cognitive Walkthrough
+ A/B Testing
+ Eye Tracking
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Cognitive Walkthrough
+1 point
+In experiment design, which approach assigns different groups to different conditions?
+ Within-subjects
+ Mixed methods
+ Between-subjects
+ Triangulated testing
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Between-subjects
+1 point
+Which metric measures how fast users complete a task?
+ Error severity
+ Task success rate
+ Time on task
+ Net Promoter Score
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Time on task
+1 point
+Eye tracking helps evaluators understand:
+ System load time
+ Where users focus attention on the interface
+ User emotions only
+ The number of app downloads
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Where users focus attention on the interface
+1 point
+Which principle ensures that participants voluntarily agree to evaluation?
+ Counterbalancing
+ Informed consent
+ Aesthetic consistency
+ Reliability
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Informed consent
+1 point
+Which evaluation method is cost-effective and identifies issues early using established principles?
+ A/B Testing
+ Heuristic Evaluation
+ Biometric Metrics
+ Field Studies
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Heuristic Evaluation
+1 point
+Which predictive model estimates pointing time based on movement distance and target size?
+ Hick’s Law
+ Mental Model
+ Cognitive Load Theory
+ Fitts’s Law
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Fitts’s Law
+
+IoT refers to:
+ A network of physical objects with sensors and connectivity
+ Devices that store only offline data
+ Tools without any automation
+ Only entertainment systems
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+A network of physical objects with sensors and connectivity
+1 point
+The main goal of IoT is:
+ To increase device size
+ To “connect the unconnected”
+ To remove automation from homes
+ To limit wireless technology
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+To “connect the unconnected”
+1 point
+Which example shows HCI + IoT interaction?
+ A robotic arm running without feedback
+ Users controlling smart bulbs via a mobile app
+ Devices interacting only through printed manuals
+ A non-digital clock
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Users controlling smart bulbs via a mobile app
+1 point
+Which interaction modalities are common in IoT?
+ Voice, gesture, and touch
+ Only handwritten input
+ Only QR-code scanning
+ Only mechanical switches
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Voice, gesture, and touch
+1 point
+A major HCI challenge in IoT is:
+ Increasing UI colors
+ Achieving consistent interaction across many devices
+ Ensuring devices always remain offline
+ Removing all system notifications
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Achieving consistent interaction across many devices
+1 point
+Why is HCI crucial in IoT systems?
+ It hides system feedback
+ It ensures usability and intuitive interaction across devices
+ It prevents real-time interaction
+ It forces users to follow only one workflow
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+It ensures usability and intuitive interaction across devices
+1 point
+HaptiDrag creates friction using:
+ Heated plates
+ Ultrasonic vibrations
+ Electroadhesion technology
+ Physical wheels
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Electroadhesion technology
+1 point
+HaptiDrag enhances VR by:
+ Giving realistic tactile feedback with variable friction
+ Removing haptic sensations
+ Reducing VR stability
+ Removing all gestures
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Giving realistic tactile feedback with variable friction
+1 point
+MobiTangibles supports VR tool training by:
+ Tracking small tool movements using smartphone magnetometers
+ Using heat sensors only
+ Removing all sensors
+ Replacing tools with QR codes
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Tracking small tool movements using smartphone magnetometers
+1 point
+A limitation of MobiTangibles is:
+ It cannot function on wooden surfaces
+ It may damage magnetic-sensitive objects like credit cards
+ It needs no smartphone
+ It cannot detect small magnets at close range
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+It may damage magnetic-sensitive objects like credit cards
+
+LLMs are primarily designed to:
+ Predict and generate language using large-scale training data
+ Render 3D animations
+ Compress multimedia files
+ Control robotic hardware
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Predict and generate language using large-scale training data
+1 point
+Which of the following is an example of a multimodal input for an AI system?
+ Only typed text
+ Text, image, or audio combined
+ A Wi-Fi password
+ A device serial number
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Text, image, or audio combined
+1 point
+What is the function of prompting in LLM interactions?
+ Debugging internal model weights
+ Giving the model instructions or context to perform a task
+ Measuring CPU temperature
+ Optimizing internet bandwidth
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Giving the model instructions or context to perform a task
+1 point
+Which is a key challenge in AI-based personalization?
+ Limited screen brightness
+ Privacy concerns around user data
+ High-fidelity UI design
+ Lack of color contrast in icons
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Privacy concerns around user data
+1 point
+In behavior modeling, “Effect” refers to:
+ The color of the UI
+ The user’s actual response or action
+ The predicted CPU usage
+ The system’s refresh rate
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+The user’s actual response or action
+1 point
+Zero-shot prompting allows the model to:
+ Produce outputs without being given examples
+ Run without electricity
+ Access private user data
+ Train without GPUs
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Produce outputs without being given examples
+1 point
+Which of these is a benefit of AI for accessibility?
+ Faster firmware updates
+ Real-time speech-to-text for deaf users
+ Higher download speeds
+ Larger app icons
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Real-time speech-to-text for deaf users
+1 point
+Behavior-optimized content refers to:
+ Messages crafted to trigger specific user reactions
+ Code that compiles automatically
+ Images compressed for mobile phones
+ Deleted browsing history
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Messages crafted to trigger specific user reactions
+1 point
+Ethical concerns with LLMs include:
+ Keyboard layouts
+ Bias, manipulation risk, and misinformation
+ Slow Wi-Fi speed
+ File naming conventions
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Bias, manipulation risk, and misinformation
+1 point
+An MLLM (Multimodal Large Language Model) improves HCI by:
+ Understanding and generating across multiple input/output formats
+ Replacing all user research
+ Removing the need for interfaces
+ Turning apps into offline-only tools
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Understanding and generating across multiple input/output formats
+
+Privacy in HCI refers to:
+ Users’ ability to control their personal data
+ Increasing app size
+ Removing encryption from messages
+ Designing only visual elements
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Users’ ability to control their personal data
+1 point
+Which of the following is an example of a security feature?
+ Dark themes
+ Two-factor authentication (2FA)
+ Changing wallpapers
+ Offline advertisements
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Two-factor authentication (2FA)
+1 point
+Deepfakes are created using:
+ Generative Adversarial Networks (GANs)
+ Spreadsheet formulas
+ Static HTML tags
+ Audio compression tools
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Generative Adversarial Networks (GANs)
+1 point
+Which type of harm involves AI generating biased or unfair outcomes?
+ Bias and discrimination
+ Increased RAM usage
+ Reduced display brightness
+ Slow keyboard response
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Bias and discrimination
+1 point
+A real-world example of privacy by design is:
+ WhatsApp’s end-to-end encryption
+ Phone ringtones
+ Auto-rotate screen settings
+ File naming conventions
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+WhatsApp’s end-to-end encryption
+1 point
+One major risk of deepfakes is:
+ Creating propaganda or misinformation
+ Improving audio quality
+ Faster battery charging
+ Removing the need for passwords
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Creating propaganda or misinformation
+1 point
+Security in HCI focuses on:
+ Protecting user data from unauthorized access
+ Increasing the number of UI animations
+ Designing only for children
+ Removing all login screens
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Protecting user data from unauthorized access
+1 point
+GDPR impacts HCI design by requiring:
+ Clear consent mechanisms and privacy transparency
+ More emojis in interfaces
+ Mandatory dark mode
+ Faster loading animations
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Clear consent mechanisms and privacy transparency
+1 point
+Which tool supports secure authentication?
+ Google Authenticator
+ Stopwatch app
+ Video filters
+ Calculator app
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Google Authenticator
+1 point
+A major challenge in privacy & security design is:
+ Balancing usability with strong protections
+ Removing all security features entirely
+ Hiding all system messages
+ Making interfaces more confusing
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Balancing usability with strong protections
+
+Shannon’s Level C focuses on:
+ Whether the received meaning achieves the intended effect
+ Hardware choices
+ Signal compression
+ Gesture selection
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Whether the received meaning achieves the intended effect
+1 point
+In human communication, encoding means:
+ Choosing fonts
+ Converting thoughts into words or symbols
+ Measuring noise levels
+ Compressing audio
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Converting thoughts into words or symbols
+1 point
+A key feature of modern conversational AI is:
+ Natural Language Understanding
+ Monochrome output
+ Manual rule-writing
+ Offline-only processing
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Natural Language Understanding
+1 point
+An example of a conversational AI assistant is:
+ A calculator
+ A stapler
+ Google Assistant
+ A desk lamp
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Google Assistant
+1 point
+A communication barrier includes:
+ Wallpapers
+ Volume changes
+ Extra brightness
+ Semantic misunderstandings
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Semantic misunderstandings
+1 point
+AI conversational systems typically:
+ Only record audio
+ Use NLP to interpret user messages
+ Require physical switches
+ Ignore user queries
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Use NLP to interpret user messages
+1 point
+A challenge in deploying conversational AI is:
+ Bias and misunderstanding nuanced input
+ Limited font choices
+ Keyboard shortcuts
+ Battery drainage
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Bias and misunderstanding nuanced input
+1 point
+Asimov’s First Law states:
+ Robots must obey all commands
+ Robots must protect themselves
+ Robots may not harm humans or allow harm
+ Robots must avoid emotions
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Robots may not harm humans or allow harm
+1 point
+Socially responsible MIAs aim to:
+ Compress images
+ Promote fairness and inclusive interactions
+ Reduce accessibility
+ Avoid cultural sensitivity
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Promote fairness and inclusive interactions
+1 point
+A benefit of conversational AI in healthcare is:
+ Changing screen colors
+ Increasing room volume
+ Printing receipts
+ Offering virtual guidance such as symptom checking
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Offering virtual guidance such as symptom checking
